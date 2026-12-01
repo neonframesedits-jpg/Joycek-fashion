@@ -1,0 +1,295 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CF81456331C4D1A6AB6483FF /* ActivityTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E33BC7898FE709F35326FD1 /* ActivityTracker.swift */; };
+		4F5999387FC062D5301ABE61 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 167173B4BF1B739458F03E90 /* AppState.swift */; };
+		7939B611BD170EFAAD75A417 /* ClockOutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23640DF1E83E1D0E72EB7B47 /* ClockOutApp.swift */; };
+		F09284BB5C601F2CE083875E /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0D664FE8F96F412EB8903 /* Components.swift */; };
+		CE3D0FF96CFC9A5C24E7A166 /* DefaultPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADEC2DB0A503D02FF47DFD56 /* DefaultPlan.swift */; };
+		7C8FEC8814BFA679CDB03B94 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DCD4C35F4ACB320E2196BF8 /* Feedback.swift */; };
+		06C5C0726F4905BBE3EC3A95 /* MenuPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F4E898E050C65F0B6724DB /* MenuPanel.swift */; };
+		E0FADF967BE69B1E9F5982E1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4EFE066E4E15DF67EF08EE /* Models.swift */; };
+		BAC3E0CB68CADE7D05DFAD68 /* Overlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67C9A0A2FBBC2FA771957228 /* Overlay.swift */; };
+		367E3AC9613BA2F3D3FFDC01 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE54E0F79E8B82AF90C84C2D /* Services.swift */; };
+		C24299D89D285E985C089C0F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 344231C687A1F4BDC84AE838 /* SettingsView.swift */; };
+		FA757FD093EC556375410E0A /* StatsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B2C53AFC4AA2352377F6E59 /* StatsViews.swift */; };
+		A87787FE59E2ED4069B086BB /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C060438392E4012BF8EA0E /* Store.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7F6D01D6546BCD07518D8398 /* Clock Out.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Clock Out.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E33BC7898FE709F35326FD1 /* ActivityTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTracker.swift; sourceTree = "<group>"; };
+		167173B4BF1B739458F03E90 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		23640DF1E83E1D0E72EB7B47 /* ClockOutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockOutApp.swift; sourceTree = "<group>"; };
+		CEE0D664FE8F96F412EB8903 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		ADEC2DB0A503D02FF47DFD56 /* DefaultPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPlan.swift; sourceTree = "<group>"; };
+		1DCD4C35F4ACB320E2196BF8 /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
+		D2F4E898E050C65F0B6724DB /* MenuPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPanel.swift; sourceTree = "<group>"; };
+		8B4EFE066E4E15DF67EF08EE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		67C9A0A2FBBC2FA771957228 /* Overlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Overlay.swift; sourceTree = "<group>"; };
+		AE54E0F79E8B82AF90C84C2D /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		344231C687A1F4BDC84AE838 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7B2C53AFC4AA2352377F6E59 /* StatsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsViews.swift; sourceTree = "<group>"; };
+		45C060438392E4012BF8EA0E /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DAF6AA633395B1B76148E35B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				D8DBA3F9900DD17689CA0C4D /* ClockOut */,
+				0A2C978E52A76F0AA9F68BB5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A2C978E52A76F0AA9F68BB5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7F6D01D6546BCD07518D8398 /* Clock Out.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8DBA3F9900DD17689CA0C4D /* ClockOut */ = {
+			isa = PBXGroup;
+			children = (
+				2E33BC7898FE709F35326FD1 /* ActivityTracker.swift */,
+				167173B4BF1B739458F03E90 /* AppState.swift */,
+				23640DF1E83E1D0E72EB7B47 /* ClockOutApp.swift */,
+				CEE0D664FE8F96F412EB8903 /* Components.swift */,
+				ADEC2DB0A503D02FF47DFD56 /* DefaultPlan.swift */,
+				1DCD4C35F4ACB320E2196BF8 /* Feedback.swift */,
+				D2F4E898E050C65F0B6724DB /* MenuPanel.swift */,
+				8B4EFE066E4E15DF67EF08EE /* Models.swift */,
+				67C9A0A2FBBC2FA771957228 /* Overlay.swift */,
+				AE54E0F79E8B82AF90C84C2D /* Services.swift */,
+				344231C687A1F4BDC84AE838 /* SettingsView.swift */,
+				7B2C53AFC4AA2352377F6E59 /* StatsViews.swift */,
+				45C060438392E4012BF8EA0E /* Store.swift */,
+			);
+			path = ClockOut;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* ClockOut */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2591D2D8F19129B383433926 /* Build configuration list for PBXNativeTarget "ClockOut" */;
+			buildPhases = (
+				FCA229C23F166EBB0BA5029E /* Sources */,
+				DAF6AA633395B1B76148E35B /* Frameworks */,
+				943E4BBD9B51C81965501BA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClockOut;
+			productName = ClockOut;
+			productReference = 7F6D01D6546BCD07518D8398 /* Clock Out.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C33C66E28B3501D071CFB88C /* Build configuration list for PBXProject "ClockOut" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			productRefGroup = 0A2C978E52A76F0AA9F68BB5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* ClockOut */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		943E4BBD9B51C81965501BA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FCA229C23F166EBB0BA5029E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF81456331C4D1A6AB6483FF /* ActivityTracker.swift in Sources */,
+				4F5999387FC062D5301ABE61 /* AppState.swift in Sources */,
+				7939B611BD170EFAAD75A417 /* ClockOutApp.swift in Sources */,
+				F09284BB5C601F2CE083875E /* Components.swift in Sources */,
+				CE3D0FF96CFC9A5C24E7A166 /* DefaultPlan.swift in Sources */,
+				7C8FEC8814BFA679CDB03B94 /* Feedback.swift in Sources */,
+				06C5C0726F4905BBE3EC3A95 /* MenuPanel.swift in Sources */,
+				E0FADF967BE69B1E9F5982E1 /* Models.swift in Sources */,
+				BAC3E0CB68CADE7D05DFAD68 /* Overlay.swift in Sources */,
+				367E3AC9613BA2F3D3FFDC01 /* Services.swift in Sources */,
+				C24299D89D285E985C089C0F /* SettingsView.swift in Sources */,
+				FA757FD093EC556375410E0A /* StatsViews.swift in Sources */,
+				A87787FE59E2ED4069B086BB /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6F0B85FC643AF9C218F627EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1B05A9D10F61E514E88AF240 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		E67DED621DA82404399DCDC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clock Out";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.clockout.ClockOut;
+				PRODUCT_NAME = "Clock Out";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8951287761002419191396D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clock Out";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.clockout.ClockOut;
+				PRODUCT_NAME = "Clock Out";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C33C66E28B3501D071CFB88C /* Build configuration list for PBXProject "ClockOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F0B85FC643AF9C218F627EA /* Debug */,
+				1B05A9D10F61E514E88AF240 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2591D2D8F19129B383433926 /* Build configuration list for PBXNativeTarget "ClockOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E67DED621DA82404399DCDC1 /* Debug */,
+				8951287761002419191396D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
